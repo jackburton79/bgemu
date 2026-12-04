@@ -8,12 +8,14 @@
 #include "TextSupport.h"
 
 #include "BamResource.h"
-#include "GraphicsEngine.h"
-#include "Log.h"
+#include <jgame/GraphicsEngine.h>
+#include <jgame/Log.h>
 #include "ResManager.h"
 
 #include <algorithm>
 #include <limits.h>
+
+using namespace jgame;
 
 
 // TOOLFONT's own embedded BAM palette isn't meant to be used as-is - real
@@ -62,7 +64,7 @@ cycle_num_for_char(int c)
 }
 
 
-Font::Font(const std::string& fontName)
+GameFont::GameFont(const std::string& fontName)
 	:
 	fName(fontName),
 	fHeight(0),
@@ -82,7 +84,7 @@ Font::Font(const std::string& fontName)
 }
 
 
-Font::Font(const Font& font)
+GameFont::GameFont(const GameFont& font)
 	:
 	fName(font.fName),
 	fHeight(font.Height()),
@@ -94,7 +96,7 @@ Font::Font(const Font& font)
 }
 
 
-Font::~Font()
+GameFont::~GameFont()
 {
 	GlyphMap::iterator i;
 	for (i = fGlyphs.begin(); i != fGlyphs.end(); i++) {
@@ -105,21 +107,21 @@ Font::~Font()
 
 
 std::string
-Font::Name() const
+GameFont::Name() const
 {
 	return fName;
 }
 
 
 uint16
-Font::Height() const
+GameFont::Height() const
 {
 	return fHeight;
 }
 
 
 uint16
-Font::StringWidth(const std::string& string, uint16* height) const
+GameFont::StringWidth(const std::string& string, uint16* height) const
 {
 	uint16 totalWidth = 0;
 	uint16 maxHeight = 0;
@@ -131,7 +133,7 @@ Font::StringWidth(const std::string& string, uint16* height) const
 
 
 std::string
-Font::TruncateString(std::string& string, uint16 maxWidth, uint16* truncatedWidth) const
+GameFont::TruncateString(std::string& string, uint16 maxWidth, uint16* truncatedWidth) const
 {
 	std::string line = string;
 	size_t breakPos = string.length();
@@ -169,7 +171,7 @@ Font::TruncateString(std::string& string, uint16 maxWidth, uint16* truncatedWidt
 
 
 void
-Font::RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
+GameFont::RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
 					const GFX::Palette* palette) const
 {
 	_RenderString(string, flags, bitmap, palette, bitmap->Frame().LeftTop(), bitmap->Width());
@@ -177,7 +179,7 @@ Font::RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
 
 
 void
-Font::RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
+GameFont::RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
 					const GFX::Palette* palette, const GFX::point& point,
 					const uint32 maxWidth) const
 {
@@ -187,7 +189,7 @@ Font::RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
 
 // Returns a bitmap with the passed string rendered on it
 Bitmap*
-Font::GetRenderedString(const std::string& string, uint32 flags,
+GameFont::GetRenderedString(const std::string& string, uint32 flags,
 						const GFX::Palette* palette) const
 {
 	uint16 height;
@@ -202,11 +204,11 @@ Font::GetRenderedString(const std::string& string, uint32 flags,
 
 
 void
-Font::_LoadGlyphs(const std::string& fontName)
+GameFont::_LoadGlyphs(const std::string& fontName)
 {
 	BAMResource* fontRes = gResManager->GetBAM(fontName.c_str());
 	if (fontRes == NULL) {
-		std::cerr << Log::Red << "Font::_LoadGlyphs(): no resource ";
+		std::cerr << Log::Red << "GameFont::_LoadGlyphs(): no resource ";
 		std::cerr << fontName << Log::Normal << std::endl;
 		return;
 	}
@@ -230,7 +232,7 @@ Font::_LoadGlyphs(const std::string& fontName)
 			fGlyphs[c] = glyph;
 			fHeight = std::max(bitmap->Height(), fHeight);
 		} else {
-			std::cerr << Log::Yellow << "Font::_LoadGlyphs(): glyph not found for *";
+			std::cerr << Log::Yellow << "GameFont::_LoadGlyphs(): glyph not found for *";
 			std::cerr << int(c) << "*" << Log::Normal << std::endl;
 			break;
 		}
@@ -252,7 +254,7 @@ Font::_LoadGlyphs(const std::string& fontName)
 // mirroring the documented Right-wins-over-Left/Center precedence for
 // the horizontal axis just above.
 GFX::rect
-Font::_GetContainerRect(uint16 textWidth,
+GameFont::_GetContainerRect(uint16 textWidth,
 						 uint32 flags,
 						 const GFX::point& destPoint,
 						 uint16 width, uint16 height,
@@ -279,7 +281,7 @@ Font::_GetContainerRect(uint16 textWidth,
 
 
 GFX::rect
-Font::_CalcGlyphRect(const Glyph& glyph, uint32 flags,
+GameFont::_CalcGlyphRect(const Glyph& glyph, uint32 flags,
 							   const GFX::rect& containerRect) const
 {
 	GFX::rect rect;
@@ -293,7 +295,7 @@ Font::_CalcGlyphRect(const Glyph& glyph, uint32 flags,
 
 
 void
-Font::_RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
+GameFont::_RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
 					const GFX::Palette* palette, const GFX::point& destPoint,
 					const uint32 maxWidth) const
 {
@@ -363,7 +365,7 @@ Font::_RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
 
 
 void
-Font::_PrepareGlyphs(const std::string& string, uint16& width, uint16& height,
+GameFont::_PrepareGlyphs(const std::string& string, uint16& width, uint16& height,
 				std::vector<Glyph> *glyphs) const
 {
 	// calculate total width and height
@@ -371,7 +373,7 @@ Font::_PrepareGlyphs(const std::string& string, uint16& width, uint16& height,
 		GlyphMap::const_iterator g = fGlyphs.find(c);
 		if (g == fGlyphs.end()) {
 			// glyph not found/cached
-			std::cerr << Log::Yellow << "Font::_PrepareGlyphs: glyph '";
+			std::cerr << Log::Yellow << "GameFont::_PrepareGlyphs: glyph '";
 			std::cerr << (char)c << "' not found" << Log::Normal << std::endl;
 			continue;
 		}
@@ -391,14 +393,14 @@ FontRoster::FontsMap FontRoster::sFonts;
 
 
 /* static */
-const Font*
+const GameFont*
 FontRoster::GetFont(const std::string& name)
 {
 	const FontsMap::iterator i = sFonts.find(name);
 	if (i != sFonts.end())
 		return i->second;
 
-	Font* font = new Font(name);
+	GameFont* font = new GameFont(name);
 	sFonts[name] = font;
 
 	return font;

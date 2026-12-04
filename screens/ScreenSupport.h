@@ -6,7 +6,10 @@
 #include <vector>
 
 class Actor;
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class CREResource;
 struct CREColors;
 class ITMResource;

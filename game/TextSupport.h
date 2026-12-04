@@ -9,19 +9,23 @@
 #define TEXTSUPPORT_H_
 
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <climits>
 #include <map>
 #include <string>
 
-class BAMResource;
-class Bitmap;
+using namespace jgame;
 
+class BAMResource;
+namespace jgame { class Bitmap; }
+
+namespace jgame {
 namespace GFX {
 	struct rect;
 	struct point;
 	class Palette;
+}
 }
 
 enum text_attributes {
@@ -37,10 +41,10 @@ enum text_attributes {
 const GFX::Palette& ToolfontPalette();
 
 
-class Font {
+class GameFont {
 public:
-	Font(const std::string& fontName);
-	~Font();
+	GameFont(const std::string& fontName);
+	~GameFont();
 
 	std::string Name() const;
 	uint16 Height() const;
@@ -72,7 +76,7 @@ public:
 	};
 
 private:
-	Font(const Font&);
+	GameFont(const GameFont&);
 
 	void _LoadGlyphs(const std::string& fontName);
 	void _RenderString(const std::string& string,
@@ -104,11 +108,11 @@ private:
 
 class FontRoster {
 public:
-	static const Font* GetFont(const std::string& name);
+	static const GameFont* GetFont(const std::string& name);
 	static void Destroy();
 
 private:
-	typedef std::map<std::string, Font*> FontsMap;
+	typedef std::map<std::string, GameFont*> FontsMap;
 	static FontsMap sFonts;
 };
 

@@ -23,7 +23,7 @@
 #include "WedResource.h"
 #include "WMAPResource.h"
 #include "GameTimer.h"
-#include "Utils.h"
+#include <jgame/Utils.h>
 
 #define __STDC_FORMAT_MACROS
 
@@ -31,6 +31,8 @@
 #include <cmath>
 #include <inttypes.h>
 #include <string>
+
+using namespace jgame;
 
 
 using namespace IE;

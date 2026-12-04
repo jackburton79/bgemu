@@ -7,11 +7,15 @@
 
 #pragma once
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Control.h"
 
+using namespace jgame;
+
+namespace jgame {
 namespace GFX {
 	class rect;
+}
 }
 
 #include <functional>

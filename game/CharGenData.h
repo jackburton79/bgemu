@@ -9,9 +9,11 @@
 
 #pragma once
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <cstddef>
+
+using namespace jgame;
 
 struct CharGenRace {
 	const char* name;	// RACE.IDS / ABRACERQ row

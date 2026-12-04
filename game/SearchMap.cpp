@@ -6,11 +6,13 @@
 
 #include "SearchMap.h"
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "BmpResource.h"
 #include "ResManager.h"
 
 #include <math.h>
+
+using namespace jgame;
 
 
 // Search-map pixel palette indices that mean "not passable" - see

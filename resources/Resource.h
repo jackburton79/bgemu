@@ -2,14 +2,16 @@
 #define __RESOURCE_H
 
 #include "IETypes.h"
-#include "Referenceable.h"
+#include <jgame/Referenceable.h>
 
 #include <vector>
+
+using namespace jgame;
 
 struct res_ref;
 class Archive;
 class ResourceManager;
-class Stream;
+namespace jgame { class Stream; }
 class Resource : public Referenceable {
 public:
 	friend class ResourceManager;

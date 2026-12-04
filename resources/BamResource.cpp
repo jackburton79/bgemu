@@ -1,17 +1,19 @@
 #include "BamResource.h"
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Graphics.h"
-#include "GraphicsEngine.h"
-#include "Log.h"
-#include "MemoryStream.h"
-#include "Path.h"
+#include <jgame/GraphicsEngine.h>
+#include <jgame/Log.h>
+#include <jgame/MemoryStream.h>
+#include <jgame/Path.h>
 #include "IETypes.h"
-#include "ZLibDecompressor.h"
+#include <jgame/ZLibDecompressor.h>
 
 #include <assert.h>
 #include <iostream>
 #include <limits.h>
+
+using namespace jgame;
 
 #define BAM_SIGNATURE "BAM "
 #define BAMC_SIGNATURE "BAMC"

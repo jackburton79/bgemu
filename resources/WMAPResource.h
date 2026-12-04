@@ -8,9 +8,11 @@
 #ifndef __WMAPRESOURCE_H
 #define __WMAPRESOURCE_H
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "IETypes.h"
 #include "Resource.h"
+
+using namespace jgame;
 
 
 struct worldmap_entry {
@@ -83,8 +85,10 @@ struct arealink_entry {
 };
 
 
+namespace jgame {
 namespace GFX {
 	class rect;
+}
 }
 
 class AreaEntry;

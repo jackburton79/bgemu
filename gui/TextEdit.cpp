@@ -7,12 +7,14 @@
 
 #include "TextEdit.h"
 
-#include "Bitmap.h"
-#include "GraphicsEngine.h"
+#include <jgame/Bitmap.h>
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "TextSupport.h"
-#include "Timer.h"
+#include <jgame/Timer.h>
 #include "Window.h"
+
+using namespace jgame;
 
 
 // The caret shows for half of every second.

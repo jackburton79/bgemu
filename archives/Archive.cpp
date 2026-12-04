@@ -1,13 +1,15 @@
 #include "Archive.h"
 #include "BIFArchive.h"
 #include "DirectoryArchive.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "FileArchive.h"
-#include "Utils.h"
+#include <jgame/Utils.h>
 
 #include <stdio.h>
 #include <string.h>
 #include <new>
+
+using namespace jgame;
 
 /* static */
 Archive*

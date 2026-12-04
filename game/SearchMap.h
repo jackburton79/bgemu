@@ -5,10 +5,11 @@
 #ifndef _SEARCHMAP_H
 #define _SEARCHMAP_H
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
+using namespace jgame;
 
-class Bitmap;
+namespace jgame { class Bitmap; }
 class SearchMap {
 public:
 	SearchMap(std::string name);

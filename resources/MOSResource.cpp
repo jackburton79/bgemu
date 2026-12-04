@@ -7,10 +7,12 @@
 
 #include "MOSResource.h"
 
-#include "Bitmap.h"
-#include "GraphicsEngine.h"
-#include "MemoryStream.h"
-#include "ZLibDecompressor.h"
+#include <jgame/Bitmap.h>
+#include <jgame/GraphicsEngine.h>
+#include <jgame/MemoryStream.h>
+#include <jgame/ZLibDecompressor.h>
+
+using namespace jgame;
 
 #define MOS_SIGNATURE "MOS "
 #define MOSC_SIGNATURE "MOSC"

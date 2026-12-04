@@ -4,13 +4,15 @@
 
 #include "PLTResource.h"
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "BmpResource.h"
 #include "CreResource.h"
 #include "ResManager.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
 
 #include <iostream>
+
+using namespace jgame;
 
 
 /* static */

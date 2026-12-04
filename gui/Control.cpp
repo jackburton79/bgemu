@@ -8,7 +8,7 @@
 #include "Control.h"
 
 #include "Button.h"
-#include "GraphicsDefs.h"
+#include <jgame/GraphicsDefs.h>
 #include "GUI.h"
 #include "Label.h"
 #include "Scrollbar.h"
@@ -16,6 +16,8 @@
 #include "TextArea.h"
 #include "TextEdit.h"
 #include "Window.h"
+
+using namespace jgame;
 
 
 Control::Control(IE::control* control)

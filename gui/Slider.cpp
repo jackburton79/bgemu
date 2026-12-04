@@ -6,11 +6,13 @@
  */
 
 #include "BamResource.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "MOSResource.h"
 #include "ResManager.h"
 #include "Slider.h"
 #include "Window.h"
+
+using namespace jgame;
 
 
 Slider::Slider(IE::slider* slider)

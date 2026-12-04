@@ -1,13 +1,15 @@
 #pragma once
 
 #include "Control.h"
-#include "GraphicsDefs.h"
+#include <jgame/GraphicsDefs.h>
 #include "IETypes.h"
 #include "Object.h"
 
+using namespace jgame;
+
 
 class AreaEntry;
-class Bitmap;
+namespace jgame { class Bitmap; }
 class Region;
 class RoomBase : public Object, public Control {
 public:

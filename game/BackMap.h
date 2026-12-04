@@ -10,10 +10,12 @@
 
 #include <vector>
 
-#include "GraphicsDefs.h"
+#include <jgame/GraphicsDefs.h>
 #include "IETypes.h"
 
-class Bitmap;
+using namespace jgame;
+
+namespace jgame { class Bitmap; }
 class MapOverlay;
 class TileCell;
 class WEDResource;

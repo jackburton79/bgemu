@@ -4,7 +4,7 @@
 #include "CharGenData.h"
 #include "Core.h"
 #include "CreResource.h"
-#include "MemoryStream.h"
+#include <jgame/MemoryStream.h>
 #include "Party.h"
 #include "ResManager.h"
 
@@ -12,6 +12,8 @@
 #include <strings.h>
 #include <iostream>
 #include <sstream>
+
+using namespace jgame;
 
 
 void

@@ -1,11 +1,13 @@
 #include "MovieDecoder.h"
 #include "MveResource.h"
-#include "SoundEngine.h"
-#include "Stream.h"
-#include "Timer.h"
+#include <jgame/SoundEngine.h>
+#include <jgame/Stream.h>
+#include <jgame/Timer.h>
 
 #include <iostream>
 #include <limits.h>
+
+using namespace jgame;
 
 
 enum chunk_type {

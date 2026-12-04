@@ -9,9 +9,11 @@
 #define GAMESCRIPT_TRIGGERS_H_
 
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <string>
+
+using namespace jgame;
 
 struct Triggers {
 	int32 id;

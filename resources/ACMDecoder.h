@@ -11,9 +11,11 @@
 #ifndef ACMDECODER_H_
 #define ACMDECODER_H_
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <vector>
+
+using namespace jgame;
 
 class ACMDecoder {
 public:

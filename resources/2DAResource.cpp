@@ -8,10 +8,12 @@
 #include "2DAResource.h"
 
 #include "EncryptionKey.h"
-#include "EncryptedStream.h"
-#include "Log.h"
+#include <jgame/EncryptedStream.h>
+#include <jgame/Log.h>
 
 #include <cstdlib>
+
+using namespace jgame;
 
 #define TWODA_SIGNATURE "2DA "
 #define TWODA_VERSION_1 "V1.0"

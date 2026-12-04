@@ -8,10 +8,12 @@
 #pragma once
 
 #include "Control.h"
-#include "GraphicsDefs.h"
+#include <jgame/GraphicsDefs.h>
 #include "IETypes.h"
 
-class Bitmap;
+using namespace jgame;
+
+namespace jgame { class Bitmap; }
 class Window;
 class Button: public Control {
 public:

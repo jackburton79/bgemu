@@ -8,7 +8,7 @@
 #include "GameConsole.h"
 
 #include "Commands.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "ShellCommand.h"
 
 #include <SDL.h>
@@ -18,6 +18,8 @@
 #include <fstream>
 #include <iostream>
 #include <string>
+
+using namespace jgame;
 
 struct LockContext {
 	LockContext()

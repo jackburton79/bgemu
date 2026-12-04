@@ -1,14 +1,16 @@
 #include "WedResource.h"
 
 #include "Door.h"
-#include "Polygon.h"
+#include <jgame/Polygon.h>
 #include "ResManager.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
 #include "TileCell.h"
 
 #include <assert.h>
 #include <cmath>
 #include <cstdio>
+
+using namespace jgame;
 
 
 struct overlay {

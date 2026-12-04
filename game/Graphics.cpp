@@ -1,8 +1,10 @@
 #include "Graphics.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 
 #include <assert.h>
 #include <string.h>
+
+using namespace jgame;
 
 /* static */
 int

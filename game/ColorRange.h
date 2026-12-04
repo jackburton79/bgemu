@@ -6,9 +6,11 @@
 
 #pragma once
 
-#include "GraphicsDefs.h"
+#include <jgame/GraphicsDefs.h>
 
 #include <vector>
+
+using namespace jgame;
 
 struct CREColors;
 

@@ -11,12 +11,14 @@
 #include "CreResource.h"
 #include "Core.h"
 #include "ITMResource.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "ResManager.h"
 
 #include <algorithm>
 #include <sstream>
 #include <string>
+
+using namespace jgame;
 
 
 // One builder per "animation style" (IESDP's avatar-naming families). The

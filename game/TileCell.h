@@ -2,12 +2,14 @@
 #define __TILE_H
 
 
-#include "Bitmap.h"
-#include "GraphicsDefs.h"
-#include "SupportDefs.h"
+#include <jgame/Bitmap.h>
+#include <jgame/GraphicsDefs.h>
+#include <jgame/SupportDefs.h>
 
 #include <list>
 #include <vector>
+
+using namespace jgame;
 
 class Actor;
 class Door;

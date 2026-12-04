@@ -8,14 +8,16 @@
 #include "TextArea.h"
 
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Core.h"
 #include "Dialog.h"
 #include "Game.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "Scrollbar.h"
 #include "TextSupport.h"
 #include "Window.h"
+
+using namespace jgame;
 
 
 const static int16 kLineSpacing = 5;
@@ -80,7 +82,7 @@ TextArea::Draw()
 	if (fChanged) {
 		GFX::rect rect(0, -fYOffset, fBitmap->Width(), fBitmap->Height());
 		std::string fontName = static_cast<IE::text_area*>(fControl)->font_bam.CString();
-		const Font* font = FontRoster::GetFont(fontName);
+		const GameFont* font = FontRoster::GetFont(fontName);
 		fBitmap->Clear(0);
 		uint32 flags = IE::LABEL_JUSTIFY_LEFT | IE::LABEL_JUSTIFY_BOTTOM;
 
@@ -245,7 +247,7 @@ TextArea::_AddText(std::string textString, int32 dialogOption)
 {
 	IE::text_area* textArea = static_cast<IE::text_area*>(fControl);
 	std::string fontName = textArea->font_bam.CString();
-	const Font* font = FontRoster::GetFont(fontName);
+	const GameFont* font = FontRoster::GetFont(fontName);
 
 	while (!textString.empty()) {
 		TextLine newLine;

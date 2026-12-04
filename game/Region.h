@@ -11,9 +11,11 @@
 
 #include "IETypes.h"
 #include "Object.h"
-#include "Polygon.h"
+#include <jgame/Polygon.h>
 
 #include <list>
+
+using namespace jgame;
 
 class Region: public Object {
 public:

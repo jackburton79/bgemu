@@ -9,12 +9,14 @@
 #pragma once
 
 #include "ACMStream.h"
-#include "AudioStream.h"
+#include <jgame/AudioStream.h>
 #include "MusPlaylist.h"
 
 #include <atomic>
 #include <memory>
 #include <string>
+
+using namespace jgame;
 
 class PlaylistStream : public AudioStream {
 public:

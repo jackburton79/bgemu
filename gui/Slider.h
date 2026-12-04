@@ -10,7 +10,10 @@
 #include "Control.h"
 
 class BAMResource;
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class Slider: public Control {
 public:
 	Slider(IE::slider* slider);

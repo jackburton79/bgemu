@@ -1,10 +1,12 @@
 #include "DirectoryArchive.h"
 #include "FileArchive.h"
-#include "Path.h"
+#include <jgame/Path.h>
 
 #include <iostream>
 #include <errno.h>
 #include <string>
+
+using namespace jgame;
 
 DirectoryArchive::DirectoryArchive(const char *path)
 	:

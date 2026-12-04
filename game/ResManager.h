@@ -2,7 +2,7 @@
 #define __RESOURCE_MANAGER_H
 
 #include "KEYResource.h"
-#include "Path.h"
+#include <jgame/Path.h>
 #include "Resource.h"
 #include "IETypes.h"
 
@@ -11,6 +11,8 @@
 #include <string>
 #include <unordered_map>
 #include <vector>
+
+using namespace jgame;
 
 extern const char *kKeyResource;
 extern const char *kDialogResource;

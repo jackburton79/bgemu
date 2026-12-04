@@ -1,7 +1,7 @@
 #include "StoreScreen.h"
 
 #include "Actor.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Button.h"
 #include "Core.h"
 #include "CreResource.h"
@@ -23,6 +23,8 @@
 #include <iostream>
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 // GUISTORE.CHU (BG1 and BG2 share this layout; confirmed by dumping both).
 // Window 2 is the Buy/Sell page: 4 shelf slots (5-8) with a scrollbar (11)

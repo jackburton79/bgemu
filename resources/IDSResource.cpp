@@ -1,12 +1,14 @@
 #include "IDSResource.h"
 
 #include "EncryptionKey.h"
-#include "EncryptedStream.h"
-#include "Utils.h"
+#include <jgame/EncryptedStream.h>
+#include <jgame/Utils.h>
 
 #include <algorithm>
 #include <stdlib.h>
 #include <stdexcept>
+
+using namespace jgame;
 
 
 /* static */

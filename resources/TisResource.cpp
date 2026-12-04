@@ -1,7 +1,9 @@
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "TisResource.h"
-#include "GraphicsEngine.h"
-#include "Stream.h"
+#include <jgame/GraphicsEngine.h>
+#include <jgame/Stream.h>
+
+using namespace jgame;
 
 
 #define TIS_SIGNATURE "TIS "

@@ -63,7 +63,10 @@ private:
 
 
 struct SearchNode;
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class NodeSearchContext;
 class PathFinder {
 public:

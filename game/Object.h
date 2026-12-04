@@ -10,15 +10,17 @@
 
 #include "ActionState.h"
 #include "IETypes.h"
-#include "Polygon.h"
-#include "Referenceable.h"
-#include "SupportDefs.h"
+#include <jgame/Polygon.h>
+#include <jgame/Referenceable.h>
+#include <jgame/SupportDefs.h>
 #include "Variables.h"
 
 #include <array>
 #include <list>
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 class Object;
 

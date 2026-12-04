@@ -3,10 +3,12 @@
 
 #include "IETypes.h"
 #include "ScriptObjects.h"
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 #include "Tokenizer.h"
 
 #include <vector>
+
+using namespace jgame;
 
 
 

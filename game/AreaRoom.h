@@ -3,14 +3,16 @@
 
 #include "RoomBase.h"
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "IETypes.h"
 #include "Object.h"
-#include "Reference.h"
+#include <jgame/Reference.h>
 #include "Variables.h"
 
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 typedef std::vector<Actor*> ActorsList;
 
@@ -19,7 +21,7 @@ class Animation;
 class ARAResource;
 class BCSResource;
 class BackMap;
-class Bitmap;
+namespace jgame { class Bitmap; }
 class Container;
 class Door;
 class Effect;

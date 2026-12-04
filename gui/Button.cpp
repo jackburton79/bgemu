@@ -7,7 +7,7 @@
 
 #include "BamResource.h"
 #include "Button.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "ResManager.h"
 #include "RoomBase.h"
@@ -16,6 +16,8 @@
 
 #include <algorithm>
 #include <string>
+
+using namespace jgame;
 
 
 Button::Button(IE::button* button)
@@ -99,7 +101,7 @@ Button::SetText(const std::string& text)
 	if (text.empty())
 		return;
 
-	const Font* font = FontRoster::GetFont("TOOLFONT");
+	const GameFont* font = FontRoster::GetFont("TOOLFONT");
 	if (font == NULL)
 		return;
 
@@ -220,7 +222,7 @@ Button::SetIconCount(int count)
 		fCountBitmap = NULL;
 	}
 	if (count > 1) {
-		const Font* font = FontRoster::GetFont("TOOLFONT");
+		const GameFont* font = FontRoster::GetFont("TOOLFONT");
 		if (font != NULL) {
 			// TOOLFONT needs this gradient supplied explicitly - see
 			// its own comment (game/TextSupport.cpp) for why.

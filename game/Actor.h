@@ -1,7 +1,7 @@
 #ifndef __ACTOR_H
 #define __ACTOR_H
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "IETypes.h"
 #include "Object.h"
 #include "PCStats.h"
@@ -10,6 +10,8 @@
 
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 const static uint32 kNumAnimations = 8;
 const static uint32 kNumActions = 2;
@@ -46,7 +48,7 @@ struct attack_profile {
 class Animation;
 class AnimationFactory;
 class AreaRoom;
-class Bitmap;
+namespace jgame { class Bitmap; }
 class BCSResource;
 class CREResource;
 class ITMResource;

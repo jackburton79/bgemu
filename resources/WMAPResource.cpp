@@ -7,10 +7,12 @@
 #include "WMAPResource.h"
 
 #include "BamResource.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "ResManager.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
 #include "TLKResource.h"
+
+using namespace jgame;
 
 
 #define WMAP_SIGNATURE "WMAP"

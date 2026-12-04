@@ -10,14 +10,18 @@
 #include <vector>
 
 #include "IETypes.h"
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
-class Bitmap;
+using namespace jgame;
+
+namespace jgame { class Bitmap; }
 class CHUIResource;
 class Control;
+namespace jgame {
 namespace GFX {
 	class rect;
 	class point;
+}
 }
 class Window {
 public:

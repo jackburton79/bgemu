@@ -1,9 +1,11 @@
 #include "Effect.h"
 
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "ResManager.h"
 #include "VVCResource.h"
+
+using namespace jgame;
 
 Effect::Effect(const res_ref& name, IE::point where)
 	:

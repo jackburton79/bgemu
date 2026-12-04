@@ -8,9 +8,11 @@
 #ifndef __CONSOLE_H_
 #define __CONSOLE_H_
 
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 
 #include <sstream>
+
+using namespace jgame;
 
 typedef enum {
 	LINE_ERASE_WHOLE,

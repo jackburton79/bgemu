@@ -8,7 +8,9 @@
 #define ENCRYPTIONKEY_H
 
 
-#include <SupportDefs.h>
+#include <jgame/SupportDefs.h>
+
+using namespace jgame;
 
 extern const size_t kEncryptionKeySize;
 extern const uint8 kEncryptionKey[];

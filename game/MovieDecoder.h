@@ -1,13 +1,17 @@
 #ifndef __MOVIEDECODER_H
 #define __MOVIEDECODER_H
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
+
+using namespace jgame;
 
 
 #define DEBUG 1
 
+namespace jgame {
 namespace GFX {
 	struct Color;
+}
 }
 class MovieDecoderObserver {
 public:
@@ -15,10 +19,8 @@ public:
 	virtual void BlockDecoded(uint8 opcode, const GFX::rect& rect) = 0;
 	virtual void Print() = 0;
 };
-
-
-class GraphicsEngine;
-class Stream;
+namespace jgame { class GraphicsEngine; }
+namespace jgame { class Stream; }
 class MovieDecoder {
 public:
 	MovieDecoder();

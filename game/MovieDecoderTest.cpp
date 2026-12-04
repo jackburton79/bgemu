@@ -1,11 +1,13 @@
-#include "GraphicsEngine.h"
-#include "MemoryStream.h"
+#include <jgame/GraphicsEngine.h>
+#include <jgame/MemoryStream.h>
 #include "MovieDecoder.h"
 
 #include <cstring>
 #include <iomanip>
 #include <iostream>
 #include <map>
+
+using namespace jgame;
 
 class OpcodeCounter : public MovieDecoderObserver {
 	void Print() override {

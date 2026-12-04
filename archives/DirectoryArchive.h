@@ -2,13 +2,17 @@
 #define __DIRECTORYARCHIVE_H
 
 #include "Archive.h"
-#include "Path.h"
+#include <jgame/Path.h>
 
 #include <dirent.h>
 
+using namespace jgame;
+
+namespace jgame {
 namespace Storage {
 	class Path;
-};
+}
+}
 
 class DirectoryArchive : public Archive {
 public:

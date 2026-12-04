@@ -8,15 +8,17 @@
 
 #include "BackMap.h"
 
-#include "Bitmap.h"
-#include "GraphicsDefs.h"
+#include <jgame/Bitmap.h>
+#include <jgame/GraphicsDefs.h>
 #include "IETypes.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "TileCell.h"
 #include "WedResource.h"
 
 #include <assert.h>
 #include <vector>
+
+using namespace jgame;
 
 
 BackMap::BackMap(WEDResource* wed)

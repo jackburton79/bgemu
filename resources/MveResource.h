@@ -14,9 +14,10 @@ struct op_stream_header {
 	uint8 type;
 	uint8 version;
 };
+namespace jgame { class Bitmap; }
 
+using namespace jgame;
 
-class Bitmap;
 class MovieDecoder;
 // Parses the MVE container format only (chunks/stream opcodes, audio/
 // video/palette/timer data) - playback (pacing, input, presenting frames

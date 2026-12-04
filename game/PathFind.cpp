@@ -8,7 +8,9 @@
 #include <vector>
 
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
+
+using namespace jgame;
 
 static constexpr uint32 kMaxTries = 500000;
 

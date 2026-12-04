@@ -4,11 +4,15 @@
 #include "Resource.h"
 
 
+namespace jgame {
 namespace GFX {
 	class Palette;
 }
+}
+namespace jgame { class Bitmap; }
 
-class Bitmap;
+using namespace jgame;
+
 class BAMResource : public Resource {
 public:
 	BAMResource(const res_ref& name);

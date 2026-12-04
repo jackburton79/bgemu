@@ -9,13 +9,15 @@
 
 #include <algorithm>
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Control.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "MOSResource.h"
 #include "ResManager.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
 #include "Window.h"
+
+using namespace jgame;
 
 
 #define CHU_SIGNATURE "CHUI"

@@ -15,7 +15,7 @@
 #include "IETypes.h"
 #include "KeyDatabase.h"
 #include "KEYResource.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "MOSResource.h"
 #include "MveResource.h"
 #include "PLTResource.h"
@@ -34,6 +34,8 @@
 #include <algorithm>
 #include <iostream>
 #include <limits.h>
+
+using namespace jgame;
 
 #define USE_OVERRIDE 1
 
@@ -167,7 +169,7 @@ ResourceManager::Initialize(const char *path)
 		if (gResManager == NULL)
 			gResManager = new ResourceManager(path);
 	} catch (std::exception& e) {
-		std::cerr << RED(e.what()) << std::endl;
+		std::cerr << Log::InRed(e.what()) << std::endl;
 		return false;
 	}
 	return true;
@@ -211,8 +213,8 @@ ResourceManager::GetResource(const char* fullName)
 	res_ref name = leaf.c_str();
 
 	auto logError = [&](const std::string& message) {
-		std::cerr << RED(kComponentName) << RED("GetResource(") << RED(fullName)
-			<< RED("): ") << RED(message) << std::endl;
+		std::cerr << Log::InRed(kComponentName) << Log::InRed("GetResource(") << Log::InRed(fullName)
+			<< Log::InRed("): ") << Log::InRed(message) << std::endl;
 	};
 
 	int type;
@@ -269,9 +271,9 @@ ResourceManager::GetResource(const res_ref &name, uint16 type)
 	const ref_type id = {name, type};
 	const KeyResEntry *entry = fKeyDB->Find(id);
 	if (entry == NULL) {
-		std::cerr << RED(kComponentName) << RED("GetResource(");
-		std::cerr << RED(name.CString()) << RED(", ") << RED(strresource(type));
-		std::cerr << RED("): Resource does not exist!") << std::endl;
+		std::cerr << Log::InRed(kComponentName) << Log::InRed("GetResource(");
+		std::cerr << Log::InRed(name.CString()) << Log::InRed(", ") << Log::InRed(strresource(type));
+		std::cerr << Log::InRed("): Resource does not exist!") << std::endl;
 		return NULL;
 	}
 
@@ -307,11 +309,11 @@ ResourceManager::GetTLK(const char* name)
 
 		tlk->Acquire();
 		if (fDebugLevel > 0)
-			std::cout << GREEN("OK!") << std::endl;
+			std::cout << Log::InGreen("OK!") << std::endl;
 	} catch (std::exception& e) {
 		if (fDebugLevel > 0)
-			std::cout << RED("FAILED!");
-		std::cerr << RED(e.what()) << std::endl;
+			std::cout << Log::InRed("FAILED!");
+		std::cerr << Log::InRed(e.what()) << std::endl;
 		if (tlk->Release())
 			delete tlk;
 		tlk = NULL;
@@ -631,11 +633,11 @@ ResourceManager::_LoadResource(const KeyResEntry &entry)
 		archive = Archive::Create(fullPath.c_str());
 		if (archive == NULL) {
 			if (fDebugLevel > 0)
-				std::cout << RED("FAILED!") << std::endl;
+				std::cout << Log::InRed("FAILED!") << std::endl;
 			return NULL;
 		}
 		if (fDebugLevel > 0)
-			std::cout << GREEN("OK!") << std::endl;
+			std::cout << Log::InGreen("OK!") << std::endl;
 		fArchives[fileEntry->name] = archive;
 	}
 
@@ -643,7 +645,7 @@ ResourceManager::_LoadResource(const KeyResEntry &entry)
 										entry.key, archive);
 	if (resource == NULL) {
 		if (fDebugLevel > 0)
-			std::cout << RED(kComponentName) << RED("FAILED Loading resource!") << std::endl;
+			std::cout << Log::InRed(kComponentName) << Log::InRed("FAILED Loading resource!") << std::endl;
 		return NULL;
 	}
 

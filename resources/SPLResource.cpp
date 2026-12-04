@@ -11,7 +11,7 @@
 #define SPL_SIGNATURE "SPL "
 #define SPL_VERSION_1 "V1  "
 
-#include <Stream.h>
+#include <jgame/Stream.h>
 
 /* static */
 Resource*

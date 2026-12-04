@@ -13,13 +13,15 @@
 #include "CreResource.h"
 #include "Effect.h"
 #include "GUI.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "Object.h"
 #include "ResManager.h"
 
 #include <algorithm>
 #include <iostream>
 #include <unordered_map>
+
+using namespace jgame;
 
 
 SpellEffect::SpellEffect(int16 opcode, Object* source, int32 parameter1,

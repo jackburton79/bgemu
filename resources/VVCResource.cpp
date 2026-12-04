@@ -1,11 +1,13 @@
 #include "VVCResource.h"
 
 #include "IETypes.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
 
 #include <assert.h>
 #include <iostream>
 #include <limits.h>
+
+using namespace jgame;
 
 #define VVC_SIGNATURE "VVC "
 #define VVC_VERSION_1 "V1.0"

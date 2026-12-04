@@ -8,10 +8,12 @@
 #pragma once
 
 #include "ACMDecoder.h"
-#include "AudioStream.h"
+#include <jgame/AudioStream.h>
 
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 class ACMStream : public AudioStream {
 public:

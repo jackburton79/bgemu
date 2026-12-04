@@ -3,12 +3,14 @@
 
 #include "RoomBase.h"
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "IETypes.h"
 #include "Object.h"
 #include "WMAPResource.h"
 
 #include <vector>
+
+using namespace jgame;
 
 class ARAResource;
 class AreaEntry;

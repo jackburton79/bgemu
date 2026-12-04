@@ -1,9 +1,9 @@
 #include "Actor.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Door.h"
 #include "Graphics.h"
-#include "GraphicsEngine.h"
-#include "Log.h"
+#include <jgame/GraphicsEngine.h>
+#include <jgame/Log.h>
 #include "Region.h"
 #include "ResManager.h"
 #include "TileCell.h"
@@ -13,6 +13,8 @@
 
 #include <algorithm>
 #include <assert.h>
+
+using namespace jgame;
 
 static GFX::Color sTransparentColor = { 0, 255, 0 };
 

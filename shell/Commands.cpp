@@ -27,10 +27,10 @@
 #include "SavedGame.h"
 #include "GameConsole.h"
 #include "GameTimer.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "Label.h"
-#include "MemoryStream.h"
+#include <jgame/MemoryStream.h>
 #include "DLGResource.h"
 #include "Parsing.h"
 #include "InventoryScreen.h"
@@ -45,7 +45,7 @@
 #include "StartScreen.h"
 #include "PlaylistStream.h"
 #include "MusPlaylist.h"
-#include "SoundEngine.h"
+#include <jgame/SoundEngine.h>
 #include "GameFiles.h"
 #include "ACMStream.h"
 #include "TLKResource.h"
@@ -70,6 +70,8 @@
 #include <stdlib.h>
 
 #include <SDL.h>
+
+using namespace jgame;
 
 // Resolves the current room as an AreaRoom*, printing a message and
 // returning NULL if it isn't one (e.g. the worldmap) - shared by every

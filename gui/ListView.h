@@ -13,7 +13,10 @@
 #include "Control.h"
 
 class BAMResource;
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class Window;
 class ListView : public Control {
 public:

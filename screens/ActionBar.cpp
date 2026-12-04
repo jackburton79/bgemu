@@ -4,7 +4,7 @@
 #include "Actor.h"
 #include "AreaRoom.h"
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Button.h"
 #include "Core.h"
 #include "CreResource.h"
@@ -20,6 +20,8 @@
 #include <iostream>
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 // The action bar's buttons are GemRB's ACT_* codes (ie_action.py), which
 // are also the row numbers of GUIBTACT.2DA.

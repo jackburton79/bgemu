@@ -5,11 +5,13 @@
  *      Author: stefano
  */
 
-#include "Bitmap.h"
-#include "GraphicsEngine.h"
+#include <jgame/Bitmap.h>
+#include <jgame/GraphicsEngine.h>
 #include "ListView.h"
 #include "TextSupport.h"
 #include "Window.h"
+
+using namespace jgame;
 
 ListView::ListView(IE::control* control)
 	:
@@ -32,7 +34,7 @@ ListView::Draw()
 {
 	GFX::point itemPoint = { (sint16)fControl->x,
 			 (sint16)fControl->y };
-	const Font* font = FontRoster::GetFont("NORMAL");
+	const GameFont* font = FontRoster::GetFont("NORMAL");
 	for (StringList::iterator i = fList.begin();
 			i != fList.end(); i++) {
 		font->RenderString(*i, 0, fBitmap, NULL, itemPoint, 50);

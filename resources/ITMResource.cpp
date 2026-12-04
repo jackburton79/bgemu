@@ -9,7 +9,9 @@
 #include "ITMResource.h"
 
 #include "ResManager.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
+
+using namespace jgame;
 
 #define ITM_SIGNATURE "ITM "
 #define ITM_VERSION_1 "V1  "

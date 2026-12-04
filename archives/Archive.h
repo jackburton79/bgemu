@@ -3,7 +3,10 @@
 
 #include "IETypes.h"
 
-class MemoryStream;
+namespace jgame { class MemoryStream; }
+
+using namespace jgame;
+
 class Archive {
 public:
 	virtual ~Archive() {};

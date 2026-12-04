@@ -1,7 +1,7 @@
 #include "ScreenSupport.h"
 
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "ResManager.h"
 #include "SPLResource.h"
 
@@ -11,6 +11,8 @@
 #include "ITMResource.h"
 #include "Label.h"
 #include "Window.h"
+
+using namespace jgame;
 
 
 Bitmap*

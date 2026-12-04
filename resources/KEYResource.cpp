@@ -1,7 +1,9 @@
 #include "KEYResource.h"
 
-#include "Stream.h"
-#include "Utils.h"
+#include <jgame/Stream.h>
+#include <jgame/Utils.h>
+
+using namespace jgame;
 
 #define KEY_SIGNATURE "KEY "
 #define KEY_VERSION "V1  "

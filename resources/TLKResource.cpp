@@ -2,7 +2,9 @@
 
 #include <cstdlib>
 
-#include "Stream.h"
+#include <jgame/Stream.h>
+
+using namespace jgame;
 
 #define TLK_SIGNATURE "TLK "
 #define TLK_VERSION_1 "V1  "

@@ -12,7 +12,9 @@
 #include <functional>
 #include <string>
 
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
 
 // A line of text the player types: what is typed comes through GUI::TextFocus()
 // (InsertText(), Backspace(), Enter()), the text is drawn with the control's font

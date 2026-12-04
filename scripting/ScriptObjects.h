@@ -1,7 +1,9 @@
 #pragma once
 
 #include "IETypes.h"
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
+
+using namespace jgame;
 
 
 struct object_params {

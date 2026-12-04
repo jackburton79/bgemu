@@ -6,8 +6,10 @@
 #include "CreResource.h"
 #include "BamResource.h"
 #include "Graphics.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "ResManager.h"
+
+using namespace jgame;
 
 Animation::Animation(IE::animation *animDesc)
 	:
