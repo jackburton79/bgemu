@@ -18,7 +18,7 @@
 #include "CharacterBuilder.h"
 #include "BamResource.h"
 #include "SPLResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "BmpResource.h"
 #include "Button.h"
 #include "ColorRange.h"
@@ -33,7 +33,7 @@
 #include "NPCRoster.h"
 #include "GameJournal.h"
 #include "GameTimer.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "ITMResource.h"
 #include "Label.h"
@@ -41,7 +41,7 @@
 #include "Scrollbar.h"
 #include "STOResource.h"
 #include "Store.h"
-#include "MemoryStream.h"
+#include <jgame/MemoryStream.h>
 #include "PLTResource.h"
 #include "Parsing.h"
 #include "Party.h"
@@ -74,6 +74,8 @@
 #include <utility>
 
 #include <SDL.h>
+
+using namespace jgame;
 
 static uint32 sFrames = 0;
 static uint32 sLastFrame = 0;

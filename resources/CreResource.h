@@ -2,9 +2,11 @@
 #define __BGCREATURE_H
 
 #include "Resource.h"
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <vector>
+
+using namespace jgame;
 
 #define CRE_SIGNATURE "CRE "
 #define CRE_VERSION_1 "V1.0"

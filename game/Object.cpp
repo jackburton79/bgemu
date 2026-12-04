@@ -14,7 +14,7 @@
 #include "BCSResource.h"
 #include "Core.h"
 #include "Game.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "Region.h"
 #include "ResManager.h"
 #include "Script.h"
@@ -25,6 +25,8 @@
 
 // TODO: remove this dependency
 #include "CreResource.h"
+
+using namespace jgame;
 
 bool Object::sDebug = false;
 

@@ -10,7 +10,10 @@
 
 #include "Resource.h"
 
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class MOSResource : public Resource {
 public:
 	MOSResource(const res_ref &name);

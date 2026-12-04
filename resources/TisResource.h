@@ -5,7 +5,10 @@
 
 #include <unordered_map>
 
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class TISResource : public Resource {
 public:
 	TISResource(const res_ref& name);

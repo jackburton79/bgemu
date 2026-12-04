@@ -4,7 +4,9 @@
 
 #include "STOResource.h"
 
-#include "Stream.h"
+#include <jgame/Stream.h>
+
+using namespace jgame;
 
 #define STO_SIGNATURE "STOR"
 #define STO_VERSION_1 "V1.0"

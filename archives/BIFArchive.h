@@ -3,8 +3,10 @@
 
 #include "Archive.h"
 
+namespace jgame { class Stream; }
 
-class Stream;
+using namespace jgame;
+
 class BIFArchive : public Archive {
 public:
 	BIFArchive(const char* fileName);

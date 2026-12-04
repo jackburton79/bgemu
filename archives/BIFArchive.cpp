@@ -1,12 +1,14 @@
 #include "BIFArchive.h"
 
-#include "FileStream.h"
-#include "MemoryStream.h"
-#include "ZLibDecompressor.h"
+#include <jgame/FileStream.h>
+#include <jgame/MemoryStream.h>
+#include <jgame/ZLibDecompressor.h>
 
 #include <assert.h>
 #include <cstring>
 #include <iostream>
+
+using namespace jgame;
 
 
 #define BIF_SIGNATURE "BIFFV1  "

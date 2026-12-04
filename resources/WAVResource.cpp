@@ -9,11 +9,13 @@
 
 #include "ACMDecoder.h"
 
-#include "Log.h"
-#include "Stream.h"
+#include <jgame/Log.h>
+#include <jgame/Stream.h>
 
 #include <iostream>
 #include <string.h>
+
+using namespace jgame;
 
 // WAVE file header format
 struct wav_header {

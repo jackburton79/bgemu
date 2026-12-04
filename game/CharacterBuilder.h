@@ -12,10 +12,12 @@
 #ifndef CHARACTER_BUILDER_H_
 #define CHARACTER_BUILDER_H_
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 class CharacterBuilder {
 public:

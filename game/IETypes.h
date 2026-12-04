@@ -5,8 +5,10 @@
 #include <iostream>
 #include <vector>
 
-#include "GraphicsDefs.h"
-#include "SupportDefs.h"
+#include <jgame/GraphicsDefs.h>
+#include <jgame/SupportDefs.h>
+
+using namespace jgame;
 
 #define TILE_HEIGHT 64
 #define TILE_WIDTH 64

@@ -2,14 +2,16 @@
 	http://wiki.multimedia.cx/index.php?title=Interplay_Video
 */
 
-#include "Bitmap.h"
-#include "GraphicsEngine.h"
+#include <jgame/Bitmap.h>
+#include <jgame/GraphicsEngine.h>
 #include "MovieDecoder.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
 
 #include <assert.h>
 #include <cstring>
 #include <iostream>
+
+using namespace jgame;
 
 #define CALL_MEMBER_FUNCTION(object, ptrToMember)  ((object).*(ptrToMember))
 

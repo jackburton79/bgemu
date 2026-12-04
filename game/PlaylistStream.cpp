@@ -5,9 +5,11 @@
 #include "PlaylistStream.h"
 
 #include "GameFiles.h"
-#include "Log.h"
+#include <jgame/Log.h>
 
 #include <iostream>
+
+using namespace jgame;
 
 PlaylistStream::PlaylistStream(const MusPlaylist& playlist, size_t startIndex)
 	:

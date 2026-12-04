@@ -3,8 +3,10 @@
 
 #include "Resource.h"
 
+namespace jgame { class Bitmap; }
 
-class Bitmap;
+using namespace jgame;
+
 class BMPResource : public Resource {
 public:
 	BMPResource(uint8 *data, uint32 size, uint32 key);

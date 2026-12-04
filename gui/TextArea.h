@@ -12,12 +12,16 @@
 #include <string>
 #include <vector>
 
+namespace jgame {
 namespace GFX {
 	class Palette;
-};
+}
+}
+namespace jgame { class Bitmap; }
+class GameFont;
 
-class Bitmap;
-class Font;
+using namespace jgame;
+
 class Scrollbar;
 class TextArea: public Control {
 public:

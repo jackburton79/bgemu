@@ -8,12 +8,12 @@
 #include "CharGenScreen.h"
 #include "Game.h"
 #include "GameConsole.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "InputEvents.h"
 #include "MusPlaylist.h"
 #include "PlaylistStream.h"
-#include "SoundEngine.h"
+#include <jgame/SoundEngine.h>
 #include "StartScreen.h"
 #include "ScreenManager.h"
 #include "IETypes.h"
@@ -23,6 +23,8 @@
 
 #include <iostream>
 #include <vector>
+
+using namespace jgame;
 
 // The intro movies as GemRB's GUIScripts play them (Start.py of each game).
 static std::vector<const char*>

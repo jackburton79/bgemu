@@ -10,9 +10,11 @@
 
 #include "IETypes.h"
 #include "Object.h"
-#include "Polygon.h"
+#include <jgame/Polygon.h>
 
 #include <vector>
+
+using namespace jgame;
 
 class Container: public Object {
 public:

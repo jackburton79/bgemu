@@ -5,11 +5,13 @@
 #include "GamResource.h"
 
 #include "CreResource.h"
-#include "FileStream.h"
-#include "MemoryStream.h"
+#include <jgame/FileStream.h>
+#include <jgame/MemoryStream.h>
 
 #include <cstring>
 #include <iostream>
+
+using namespace jgame;
 
 
 #define GAM_SIGNATURE "GAME"

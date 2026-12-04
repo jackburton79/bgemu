@@ -1,9 +1,11 @@
 #ifndef __GRAPHICS_H
 #define __GRAPHICS_H
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
-class Bitmap;
+using namespace jgame;
+
+namespace jgame { class Bitmap; }
 class Graphics {
 public:
 	static int DecodeRLE(const void* src, uint32 size, void* dst, uint8 cmpIndex);

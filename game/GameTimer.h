@@ -6,12 +6,14 @@
  */
 
 #pragma once
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <map>
 #include <string>
 
-#include "Timer.h"
+#include <jgame/Timer.h>
+
+using namespace jgame;
 
 // Per IESDP (docs/iesdp-gh-pages/appendices/timers.htm), the IE tracks
 // two separate clocks: CINGAME (in-game time - only advances via

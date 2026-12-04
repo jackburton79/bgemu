@@ -4,8 +4,10 @@
 #include "Resource.h"
 
 
+namespace jgame {
 namespace GFX {
 	class Palette;
+}
 }
 
 enum effect_display_flags {
@@ -28,8 +30,10 @@ enum effect_sequence_flags {
 	EFF_SEQ_BRIGHTEN_MID = 1 << 7,
 	EFF_SEQ_BRIGHTEN_HIGH = 1 << 8,
 };
+namespace jgame { class Bitmap; }
 
-class Bitmap;
+using namespace jgame;
+
 class VVCResource : public Resource {
 public:
 	VVCResource(const res_ref& name);

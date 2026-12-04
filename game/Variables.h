@@ -7,11 +7,13 @@
 #ifndef __VARIABLES_H
 #define __VARIABLES_H
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <map>
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 
 class Object;

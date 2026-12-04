@@ -4,8 +4,11 @@
 #include "Archive.h"
 #include "IETypes.h"
 
-class MemoryStream;
-class FileStream;
+namespace jgame { class MemoryStream; }
+namespace jgame { class FileStream; }
+
+using namespace jgame;
+
 class PlainFileArchive : public Archive {
 public:
 	PlainFileArchive(const char *path);

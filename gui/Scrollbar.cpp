@@ -7,13 +7,15 @@
 
 
 #include "BamResource.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "ResManager.h"
 #include "Scrollbar.h"
 #include "TextArea.h"
 #include "Window.h"
 
 #include <algorithm>
+
+using namespace jgame;
 
 
 // Pixels scrolled per arrow click / per Pulse() while an arrow is held.

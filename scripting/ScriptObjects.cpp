@@ -1,11 +1,13 @@
 #include "ScriptObjects.h"
 
 #include "Core.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "ResManager.h"
 
 #include <cstring>
 #include <iostream>
+
+using namespace jgame;
 
 // trigger_params
 trigger_params::trigger_params()

@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "GraphicsDefs.h"
+#include <jgame/GraphicsDefs.h>
 #include "IETypes.h"
 #include "Window.h"
 
@@ -19,10 +19,14 @@
 #include <utility>
 #include <vector>
 
-class Bitmap;
+using namespace jgame;
+
+namespace jgame { class Bitmap; }
+namespace jgame {
 namespace GFX {
 	class rect;
-};
+}
+}
 
 struct string_entry {
 	std::string text;

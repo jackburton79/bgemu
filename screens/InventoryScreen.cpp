@@ -5,7 +5,7 @@
 #include "AnimationFactory.h"
 #include "AreaRoom.h"
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Button.h"
 #include "Core.h"
 #include "CreResource.h"
@@ -22,6 +22,8 @@
 #include <iostream>
 #include <string>
 #include <vector>
+
+using namespace jgame;
 
 // GUIINV.CHU control IDs used by the label-population methods below, named
 // rather than left as bare literals at each call site - all

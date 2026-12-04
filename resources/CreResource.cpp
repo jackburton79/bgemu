@@ -1,9 +1,11 @@
 #include "CreResource.h"
-#include "MemoryStream.h"
+#include <jgame/MemoryStream.h>
 
 #include <algorithm>
 #include <cstring>
 #include <stdlib.h>
+
+using namespace jgame;
 
 
 /* static */

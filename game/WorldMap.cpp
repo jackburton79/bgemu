@@ -1,12 +1,12 @@
 #include "WorldMap.h"
 
 #include "BmpResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Control.h"
 #include "Core.h"
 #include "Game.h"
 #include "Graphics.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "Label.h"
 #include "MOSResource.h"
@@ -21,6 +21,8 @@
 #include <cstring>
 #include <iostream>
 #include <stdexcept>
+
+using namespace jgame;
 
 
 WorldMap::WorldMap(const res_ref& previousArea, int direction)
@@ -72,7 +74,7 @@ WorldMap::WorldMap(const res_ref& previousArea, int direction)
 		iconFrame->BlitTo(fWorldMapBitmap, iconRect.LeftTop());
 
 		if (!areaEntry->Caption().empty()) {
-			const Font* font = FontRoster::GetFont("TOOLFONT");
+			const GameFont* font = FontRoster::GetFont("TOOLFONT");
 			Bitmap* nameBitmap = font->GetRenderedString(areaEntry->Caption(), 0,
 														 GFX::kPaletteBlack);
 			if (nameBitmap != NULL) {

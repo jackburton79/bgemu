@@ -8,9 +8,11 @@
 #ifndef TOKENIZER_H_
 #define TOKENIZER_H_
 
-#include "SupportDefs.h"
+#include <jgame/SupportDefs.h>
 
 #include <string>
+
+using namespace jgame;
 
 enum token_type {
 	TOKEN_END_OF_LINE,
@@ -39,8 +41,7 @@ struct token {
 
 
 bool operator==(const struct token &t1, const struct token &t2);
-
-class Stream;
+namespace jgame { class Stream; }
 class Tokenizer {
 public:
 	Tokenizer();

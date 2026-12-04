@@ -3,16 +3,18 @@
 #include "Actor.h"
 #include "Container.h"
 #include "CreResource.h"
-#include "FileStream.h"
-#include "Log.h"
-#include "MemoryStream.h"
+#include <jgame/FileStream.h>
+#include <jgame/Log.h>
+#include <jgame/MemoryStream.h>
 #include "Region.h"
 #include "ResManager.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
 
 #include <cstring>
 #include <stdexcept>
 #include <vector>
+
+using namespace jgame;
 
 #define AREA_SIGNATURE "AREA"
 #define AREA_VERSION_1 "V1.0"

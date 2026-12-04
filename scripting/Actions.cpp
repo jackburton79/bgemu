@@ -20,7 +20,7 @@
 #include "ScreenManager.h"
 #include "StoreScreen.h"
 #include "GameTimer.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "IDSResource.h"
 #include "ITMResource.h"
@@ -33,7 +33,7 @@
 #include "SpellEffect.h"
 #include "SPLResource.h"
 #include "STOResource.h"
-#include "Timer.h"
+#include <jgame/Timer.h>
 // TODO: Remove this dependency
 #include "TLKResource.h"
 #include "Variables.h"
@@ -44,6 +44,8 @@
 #include <iostream>
 #include <sstream>
 #include <unordered_map>
+
+using namespace jgame;
 
 
 static bool

@@ -5,14 +5,16 @@
  *      Author: stefano
  */
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Control.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "RoomBase.h"
 #include "Window.h"
 
-#include "Timer.h"
+#include <jgame/Timer.h>
+
+using namespace jgame;
 
 // Window
 Window::Window(uint16 id, int16 xPos, int16 yPos,

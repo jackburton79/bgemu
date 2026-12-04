@@ -8,7 +8,9 @@
 #include "DLGResource.h"
 
 #include "ResManager.h"
-#include "Stream.h"
+#include <jgame/Stream.h>
+
+using namespace jgame;
 
 #define DLG_SIGNATURE "DLG "
 #define DLG_VERSION_1 "V1.0"

@@ -1,13 +1,15 @@
 #include "MoviePlayer.h"
 
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "MveResource.h"
-#include "SoundEngine.h"
-#include "Timer.h"
+#include <jgame/SoundEngine.h>
+#include <jgame/Timer.h>
 
 #include <iostream>
 
 #include <SDL.h>
+
+using namespace jgame;
 
 
 void

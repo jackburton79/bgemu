@@ -5,7 +5,10 @@
 
 #include <vector>
 
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class VVCResource;
 class Effect {
 public:

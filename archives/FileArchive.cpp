@@ -1,6 +1,8 @@
 #include "FileArchive.h"
-#include "FileStream.h"
-#include "MemoryStream.h"
+#include <jgame/FileStream.h>
+#include <jgame/MemoryStream.h>
+
+using namespace jgame;
 
 
 PlainFileArchive::PlainFileArchive(const char *path)

@@ -6,7 +6,7 @@
 #include "AreaRoom.h"
 #include "BackMap.h"
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Container.h"
 #include "Core.h"
 #include "CreResource.h"
@@ -15,9 +15,9 @@
 #include "Game.h"
 #include "GUI.h"
 #include "NPCRoster.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "ITMResource.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "Party.h"
 #include "PathFind.h"
 #include "Region.h"
@@ -34,6 +34,8 @@
 #include <assert.h>
 
 #include <string>
+
+using namespace jgame;
 
 
 // Effective perception range, in area pixels. Matches the Infinity
@@ -509,7 +511,7 @@ Actor::_DrawActorText(AreaRoom* room) const
 {
 	std::string text = Text();
 	if (!text.empty()) {
-		const Font* font = FontRoster::GetFont("TOOLFONT");
+		const GameFont* font = FontRoster::GetFont("TOOLFONT");
 		// TODO: Change text color based on actor
 		::Bitmap* bitmap = font->GetRenderedString(text, 0, GFX::kPaletteYellow);
 		IE::point textPoint = Position();
@@ -532,7 +534,7 @@ Actor::_DrawActorName(AreaRoom* room) const
 		std::string text = LongName();
 		text.append(" (");
 		text.append(Name()).append(")");
-		const Font* font = FontRoster::GetFont("TOOLFONT");
+		const GameFont* font = FontRoster::GetFont("TOOLFONT");
 		fNameBitmap = font->GetRenderedString(text, 0, GFX::kPaletteYellow);
 		fNameBitmapStrRef = strRef;
 		fNameBitmapName = Name();

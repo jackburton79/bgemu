@@ -9,9 +9,11 @@
 #include <iostream>
 
 #include "BmpResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "CreResource.h"
 #include "ResManager.h"
+
+using namespace jgame;
 
 static std::vector<ColorRange> sColorRanges;
 

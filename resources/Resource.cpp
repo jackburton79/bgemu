@@ -1,12 +1,14 @@
 #include "Resource.h"
 
 #include "Archive.h"
-#include "Log.h"
-#include "MemoryStream.h"
-#include "SupportDefs.h"
+#include <jgame/Log.h>
+#include <jgame/MemoryStream.h>
+#include <jgame/SupportDefs.h>
 #include "IETypes.h"
 
 #include <cstdio>
+
+using namespace jgame;
 
 
 Resource::Resource(const res_ref& name, const uint16& type)
@@ -62,7 +64,7 @@ Resource::Dump()
 			fData->Dump();
 		}
 	} catch (std::exception& e) {
-		std::cerr << RED("Resource::Dump() caught exception: ") << RED(e.what()) << std::endl;
+		std::cerr << Log::InRed("Resource::Dump() caught exception: ") << Log::InRed(e.what()) << std::endl;
 	}
 }
 
@@ -187,10 +189,10 @@ Resource::Create(const res_ref& name, const uint16& type)
 		resource_creation_func creationFunction = get_resource_create(type);
 		res = creationFunction(name);
 	} catch (std::exception& e) {
-		std::cerr << RED("Resource::Create(): ") << RED(e.what()) << std::endl;
+		std::cerr << Log::InRed("Resource::Create(): ") << Log::InRed(e.what()) << std::endl;
 		res = NULL;
 	} catch (...) {
-		std::cerr << RED("Resource::Create(): exception thrown!") << std::endl;
+		std::cerr << Log::InRed("Resource::Create(): exception thrown!") << std::endl;
 		res = NULL;
 	}
 

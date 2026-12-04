@@ -7,7 +7,7 @@
 #include "BamResource.h"
 #include "BCSResource.h"
 #include "BmpResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Container.h"
 #include "Control.h"
 #include "Core.h"
@@ -20,16 +20,16 @@
 #include "SavedGame.h"
 #include "GameTimer.h"
 #include "Graphics.h"
-#include "Keyboard.h"
-#include "GraphicsEngine.h"
+#include <jgame/Keyboard.h>
+#include <jgame/GraphicsEngine.h>
 #include "GUI.h"
 #include "ITMResource.h"
 #include "Label.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "MOSResource.h"
 #include "Party.h"
 #include "PathFind.h"
-#include "Polygon.h"
+#include <jgame/Polygon.h>
 #include "Region.h"
 #include "ResManager.h"
 #include "SearchMap.h"
@@ -50,6 +50,8 @@
 #include <map>
 #include <sstream>
 #include <stdexcept>
+
+using namespace jgame;
 
 
 // Where AreaRoom checkpoints an area's own ARE data (see

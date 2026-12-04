@@ -18,7 +18,10 @@
 
 #include "Resource.h"
 
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 struct CREColors;
 
 class PLTResource : public Resource {

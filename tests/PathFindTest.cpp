@@ -1,5 +1,5 @@
 #include "Core.h"
-#include "GraphicsEngine.h"
+#include <jgame/GraphicsEngine.h>
 #include "PathFind.h"
 
 #include "SDL.h"
@@ -9,6 +9,8 @@
 #include <cstdlib>
 #include <iostream>
 #include <stack>
+
+using namespace jgame;
 
 enum MapType {
 	kRandomMap,

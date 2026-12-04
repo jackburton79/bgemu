@@ -18,7 +18,10 @@ enum animation_action {
 
 class Actor;
 class BAMResource;
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class CREResource;
 struct CREColors;
 class Animation {

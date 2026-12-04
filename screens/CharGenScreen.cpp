@@ -1,6 +1,6 @@
 #include "CharGenScreen.h"
 
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "BmpResource.h"
 #include "Button.h"
 #include "CharGenData.h"
@@ -24,6 +24,8 @@
 #include <algorithm>
 #include <cstdio>
 #include <cstring>
+
+using namespace jgame;
 
 // Strrefs of the captions and texts, as GemRB's GUICG scripts set them (the
 // strrefs of the loaded TLK, so in its language).

@@ -1,11 +1,13 @@
 #include "BCSResource.h"
 
-#include "Log.h"
+#include <jgame/Log.h>
 #include "Parsing.h"
 #include "Script.h"
 
 
 #include <time.h>
+
+using namespace jgame;
 
 
 /* static */

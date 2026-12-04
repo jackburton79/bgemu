@@ -1,7 +1,9 @@
 #include "BmpResource.h"
 
-#include "Bitmap.h"
-#include "Stream.h"
+#include <jgame/Bitmap.h>
+#include <jgame/Stream.h>
+
+using namespace jgame;
 
 
 

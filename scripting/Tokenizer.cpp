@@ -7,11 +7,13 @@
 
 #include "Tokenizer.h"
 
-#include "Stream.h"
+#include <jgame/Stream.h>
 
 #include <cstring>
 #include <iostream>
 #include <string>
+
+using namespace jgame;
 
 constexpr size_t kMaxTokenSize = 127;
 

@@ -10,7 +10,7 @@
 #include "Animation.h"
 #include "BackWindow.h"
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "CHUIResource.h"
 #include "Control.h"
 #include "Core.h"
@@ -19,19 +19,21 @@
 #include "Game.h"
 #include "LootWindow.h"
 #include "ScreenManager.h"
-#include "Log.h"
-#include "GraphicsEngine.h"
+#include <jgame/Log.h>
+#include <jgame/GraphicsEngine.h>
 #include "Object.h"
 #include "ResManager.h"
 #include "RoomBase.h"
-#include "Keyboard.h"
+#include <jgame/Keyboard.h>
 #include "TextArea.h"
 #include "TextSupport.h"
-#include "Timer.h"
+#include <jgame/Timer.h>
 
 
 #include <algorithm>
 #include <cctype>
+
+using namespace jgame;
 
 static GUI* sGUI = NULL;
 
@@ -327,7 +329,7 @@ GUI::Draw()
 	_DrawStrings();
 
 	if (Core::Get()->IsPaused()) {
-		const Font* font = FontRoster::GetFont("TOOLFONT");
+		const GameFont* font = FontRoster::GetFont("TOOLFONT");
 		std::string text = "Game paused";
 		// TOOLFONT needs this gradient supplied explicitly - see its own
 		// comment (game/TextSupport.cpp) for why.
@@ -396,7 +398,7 @@ GUI::SetHoverTooltip(const std::string& text)
 	}
 	if (text.empty())
 		return;
-	const Font* font = FontRoster::GetFont("TOOLFONT");
+	const GameFont* font = FontRoster::GetFont("TOOLFONT");
 	if (font != NULL) {
 		// TOOLFONT needs this gradient supplied explicitly - see its own
 		// comment (game/TextSupport.cpp) for why.
@@ -1173,7 +1175,7 @@ GUI::_DisplayStringCommon(const std::string& text,
 {
 	static uint32 sCurrentId = 0;
 
-	const Font* font = FontRoster::GetFont("TOOLFONT");
+	const GameFont* font = FontRoster::GetFont("TOOLFONT");
 
 	// Word-wrap into as many lines as needed to stay under
 	// kMaxMessageLineWidth - same TruncateString() line-breaking

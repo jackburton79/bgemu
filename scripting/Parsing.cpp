@@ -9,11 +9,13 @@
 #include "Actions.h"
 #include "Core.h"
 #include "IDSResource.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "ResManager.h"
-#include "StringStream.h"
+#include <jgame/StringStream.h>
 #include "Triggers.h"
-#include "Utils.h"
+#include <jgame/Utils.h>
+
+using namespace jgame;
 
 
 class Parameter {

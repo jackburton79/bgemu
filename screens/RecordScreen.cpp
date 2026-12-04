@@ -1,7 +1,7 @@
 #include "RecordScreen.h"
 
 #include "Actor.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "BmpResource.h"
 #include "Button.h"
 #include "Core.h"
@@ -20,6 +20,8 @@
 #include <ctype.h>
 #include <algorithm>
 #include <cstring>
+
+using namespace jgame;
 
 static const uint32 kRecNameLabelID = 268435470;
 static const uint32 kRecACLabelID = 268435496;

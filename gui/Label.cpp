@@ -6,12 +6,14 @@
  */
 
 #include "BamResource.h"
-#include "Bitmap.h"
-#include "GraphicsEngine.h"
+#include <jgame/Bitmap.h>
+#include <jgame/GraphicsEngine.h>
 #include "Label.h"
 #include "ResManager.h"
 #include "TextSupport.h"
 #include "Window.h"
+
+using namespace jgame;
 
 
 // LABEL_USE_RGB_COLORS labels carry their own ink/background gradient

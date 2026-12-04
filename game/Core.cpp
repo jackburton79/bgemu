@@ -6,18 +6,20 @@
 #include "Door.h"
 #include "Game.h"
 #include "GameTimer.h"
-#include "Log.h"
+#include <jgame/Log.h>
 #include "MoviePlayer.h"
 #include "MveResource.h"
 #include "ResManager.h"
 #include "Script.h"
-#include "SoundEngine.h"
+#include <jgame/SoundEngine.h>
 #include "WAVResource.h"
 #include "WorldMap.h"
 
 #include <algorithm>
 #include <limits.h>
 #include <stdlib.h>
+
+using namespace jgame;
 
 
 static Core* sCore = NULL;

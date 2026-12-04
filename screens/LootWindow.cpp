@@ -2,7 +2,7 @@
 
 #include "Actor.h"
 #include "BamResource.h"
-#include "Bitmap.h"
+#include <jgame/Bitmap.h>
 #include "Button.h"
 #include "Container.h"
 #include "Core.h"
@@ -17,6 +17,8 @@
 #include <algorithm>
 #include <iostream>
 #include <string>
+
+using namespace jgame;
 
 // GUIW window 8 - the loot window (identical layout in BG1 and BG2, confirmed
 // by dumping both GUIW.CHU): ids 0-5 are the source's item slots (3

@@ -31,12 +31,17 @@ private:
 	std::unordered_map<uint32, TileMap*> fTileMaps;
 };
 
+namespace jgame {
 namespace GFX {
 	struct Color;
 }
+}
 
 class Door;
-class Polygon;
+namespace jgame { class Polygon; }
+
+using namespace jgame;
+
 class WEDResource : public Resource {
 public:
 	WEDResource(const res_ref& name);

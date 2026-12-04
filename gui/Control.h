@@ -10,9 +10,13 @@
 #include "IETypes.h"
 
 
+namespace jgame {
 namespace GFX {
 	class rect;
-};
+}
+}
+
+using namespace jgame;
 
 class RoomBase;
 class Window;

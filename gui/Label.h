@@ -9,7 +9,10 @@
 
 #include "Control.h"
 
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class Label: public Control {
 public:
 	Label(IE::label* label);

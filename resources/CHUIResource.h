@@ -14,7 +14,10 @@ namespace IE {
 	struct control;
 };
 struct control_table;
-class Bitmap;
+namespace jgame { class Bitmap; }
+
+using namespace jgame;
+
 class CHUIResource;
 class Window;
 class CHUIResource: public Resource {
