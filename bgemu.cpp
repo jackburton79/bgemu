@@ -243,6 +243,8 @@ main(int argc, char **argv)
 	if (sFullScreen)
 		flags = GraphicsEngine::VIDEOMODE_FULLSCREEN;
 	GraphicsEngine::Get()->SetVideoMode(sScreenWidth, sScreenHeight, 16, flags);
+	if (!sFullScreen)
+		GraphicsEngine::Get()->SetWindowSize(800, 600);
 	
 	if (!SoundEngine::Initialize())
 		std::cerr << Log::InRed("Failed to initialize Sound Engine! Continuing anyway...") << std::endl;
