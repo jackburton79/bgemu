@@ -513,7 +513,7 @@ Actor::_DrawActorText(AreaRoom* room) const
 	if (!text.empty()) {
 		const GameFont* font = FontRoster::GetFont("TOOLFONT");
 		// TODO: Change text color based on actor
-		::Bitmap* bitmap = font->GetRenderedString(text, 0, GFX::kPaletteYellow);
+		::Bitmap* bitmap = font->GetRenderedString(text, 0, &kPaletteYellow);
 		IE::point textPoint = Position();
 		textPoint.y -= 100;
 		room->DrawBitmap(bitmap, textPoint, false);
@@ -535,7 +535,7 @@ Actor::_DrawActorName(AreaRoom* room) const
 		text.append(" (");
 		text.append(Name()).append(")");
 		const GameFont* font = FontRoster::GetFont("TOOLFONT");
-		fNameBitmap = font->GetRenderedString(text, 0, GFX::kPaletteYellow);
+		fNameBitmap = font->GetRenderedString(text, 0, &kPaletteYellow);
 		fNameBitmapStrRef = strRef;
 		fNameBitmapName = Name();
 		fNameBitmapLongName = fActor->name;
