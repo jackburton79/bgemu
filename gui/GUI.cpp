@@ -1191,7 +1191,7 @@ GUI::_DisplayStringCommon(const std::string& text,
 	uint16 combinedWidth = 0;
 	do {
 		std::string line = font->TruncateString(remaining, kMaxMessageLineWidth);
-		lineBitmaps.push_back(font->GetRenderedString(line, 0, GFX::kPaletteYellow));
+		lineBitmaps.push_back(font->GetRenderedString(line, 0, &kPaletteYellow));
 		combinedWidth = std::max(combinedWidth, lineBitmaps.back()->Width());
 	} while (!remaining.empty());
 
@@ -1202,7 +1202,7 @@ GUI::_DisplayStringCommon(const std::string& text,
 			combinedHeight += lineBitmap->Height();
 
 		bitmap = new Bitmap(combinedWidth, combinedHeight, 8);
-		bitmap->SetPalette(*GFX::kPaletteYellow);
+		bitmap->SetPalette(kPaletteYellow);
 		uint32 colorKey = 0;
 		if (lineBitmaps[0]->GetColorKey(colorKey)) {
 			bitmap->SetColorKey(colorKey);

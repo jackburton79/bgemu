@@ -76,7 +76,7 @@ WorldMap::WorldMap(const res_ref& previousArea, int direction)
 		if (!areaEntry->Caption().empty()) {
 			const GameFont* font = FontRoster::GetFont("TOOLFONT");
 			Bitmap* nameBitmap = font->GetRenderedString(areaEntry->Caption(), 0,
-														 GFX::kPaletteBlack);
+														 &kPaletteBlack);
 			if (nameBitmap != NULL) {
 				GFX::rect textRect = nameBitmap->Frame();
 				// center horizontally

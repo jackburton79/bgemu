@@ -34,6 +34,10 @@ enum text_attributes {
 };
 
 
+// Plain yellow and plain black text
+extern const GFX::Palette kPaletteYellow;
+extern const GFX::Palette kPaletteBlack;
+
 // The gradient TOOLFONT (and TOOLTIP, same story) needs supplied
 // explicitly whenever it's rendered - see the .cpp for why. Shared/
 // lazily-built rather than a per-call-site local, so every caller gets

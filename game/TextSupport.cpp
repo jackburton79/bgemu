@@ -18,6 +18,11 @@
 using namespace jgame;
 
 
+// One colour each, but for the transparent index 0
+const GFX::Palette kPaletteYellow(GFX::Color{155, 200, 0, 0}, GFX::Color{155, 200, 0, 0});
+const GFX::Palette kPaletteBlack(GFX::Color{0, 0, 0, 0}, GFX::Color{0, 0, 0, 0});
+
+
 // TOOLFONT's own embedded BAM palette isn't meant to be used as-is - real
 // fonts.2da (BG1 and BG2 agree) flags it NEED_PALETTE=1 with
 // COLOR=0xf0b08000, a tan/orange (matching GemRB's Interface::LoadFonts(),
@@ -313,7 +318,7 @@ GameFont::_RenderString(const std::string& string, uint32 flags, Bitmap* bitmap,
 
 	if (palette != NULL) {
 		if (flags & TEXT_SELECTED)
-			bitmap->SetPalette(*GFX::kPaletteYellow);
+			bitmap->SetPalette(kPaletteYellow);
 		else
 			bitmap->SetPalette(*palette);
 	} else if (fPalette != NULL) {
